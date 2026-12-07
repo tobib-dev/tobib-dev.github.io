@@ -41,4 +41,4 @@ The combination of all these processes makes the app upload workflow durable, al
 </div>
 
 
-While this video provides a very simple case of how Temporal could increase durability, it could be enhanced further with the use of replicas. This enables your workflow to continue without the need for restarting servers supporting real-time durable execution. If you are interested in Temporal, check out Temporal’s YouTube channel and this article from Tom Wheeler about Durable Execution - Definitive Guide to Durable Execution
+While this video provides a very simple case of how Temporal could increase durability, it could be enhanced further with the use of replicas. This enables your workflow to continue without the need for restarting servers supporting real-time durable execution. If you are interested in Temporal, check out [Temporal’s YouTube channel](https://www.youtube.com/c/Temporalio) and this article from Tom Wheeler about Durable Execution - [Definitive Guide to Durable Execution](https://temporal.io/blog/what-is-durable-execution)
