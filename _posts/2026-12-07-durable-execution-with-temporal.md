@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Temporal: A Quick Overview"
-date: 2026-03-04 01:09:17 -0600
+date: 2026-12-07 01:09:17 -0600
 categories: project breakdown
 ---
 
